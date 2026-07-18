@@ -1,0 +1,132 @@
+@media (max-width: 576px) {
+    .slide-container {
+        height: 20rem;
+    }
+    .slide-overlay {
+        padding: 4rem 1rem;
+    }
+    .slide-overlay p {
+        display: none;
+    }
+    .about-section {
+        padding: 4rem 1rem;
+        flex-direction: column;
+    }
+    .about-row:nth-child(2) {
+        padding: 0%;
+    }
+    .about-row {
+        width: 100% !important;
+    }
+    .about-row img {
+        width: 100% !important;
+        height: 20rem;
+    }
+
+    .service-row {
+        grid-template-columns: 1fr;
+    }
+    .service-card {
+        padding: 2rem 1rem;
+        height: fit-content;
+        /* height: 20rem; */
+    }
+    .service-card img {
+        height: auto;
+        max-height: 18rem;
+    }
+
+    .stats-section {
+        padding: 2rem 1rem;
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .team-section {
+        padding: 4rem 1rem;
+    }
+    .team-section h1 {
+        text-align: center;
+    }
+    .team-container {
+        grid-template-columns: 1fr;
+    }
+    .card-image {
+        height: 20rem;
+    }
+
+    .testimonial-section {
+        background-attachment: scroll;
+    }
+    .testimonial-container,
+    .contact-container {
+        padding: 4rem 1rem;
+        flex-direction: column;
+    }
+    .testimonial-row:nth-child(1) {
+        width: 100% !important;
+    }
+    .testimonial-row:nth-child(2) {
+        grid-template-columns: 1fr;
+    }
+    
+    .project-section {
+        padding: 4rem 1rem;
+    }
+    .project-container {
+        grid-template-columns: 1fr;
+    }
+    .project-card::after {
+        opacity: 1;
+        transform: translateY(0%);
+    }
+
+
+
+    /* About Page Styles */
+    .about-container {
+        flex-direction: column;
+    }
+    .values-section {
+        padding: 4rem 1rem;
+        grid-template-columns: 1fr;
+    }
+
+    /* Conact Page */
+
+    .contact-section {
+        padding: 2rem 1rem;
+    }
+    .contacts-container {
+        grid-template-columns: 1fr;
+    }
+    .form-grid {
+       grid-template-columns: 1fr;  
+    }
+
+    /* Projects Page */
+    .proj-slide-section {
+        grid-template-columns: 1fr;
+    }
+    .proj-slide-row img {
+        height: auto;
+    }
+    .proj-slide-row:nth-child(2) {
+        padding: 0rem 1rem;
+    }
+
+    /* Service Page */
+    .service-section {
+        padding: 4rem 1rem;
+    }
+    .service-container  {
+        width: 100%;
+        padding: ;
+        grid-template-columns: 1fr;
+    }
+    .service-container > .service-row {
+        width: 100%;
+    }
+    .project-section#serviceSim {
+        padding: 4rem 1rem;
+    }
+}

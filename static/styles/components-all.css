@@ -1,0 +1,40 @@
+
+.footer-section {
+    width: 100%;
+    background: url('../images/skyline2.jpg'), no-repeat;
+    background-position: center;
+    background-attachment: fixed;
+}
+.testimonial-container,
+.contact-container {
+    width: 100%;
+    padding: 4rem 2rem;
+    display: flex;
+    align-items: center;
+    /* display: grid;
+    place-items: center;
+    grid-template-columns: repeat(2, 1fr); */
+    gap: 2rem;
+    background: var(--image-overlay);
+    backdrop-filter: brightness(.2);
+}
+.testimonial-row,
+.contact-row {
+    flex: 1;
+}
+.testimonial-row:nth-child(2) {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1rem;
+}
+.contact-row:nth-child(2) button {
+    margin-left: auto;
+}
+.testimonial-row > h1,
+.contact-row > h1 {
+    color: white;
+    /* width: 80%; */
+}
+.contact-row p {
+    color: white;
+}

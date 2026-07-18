@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./static/styles/root.css">
+    <link rel="stylesheet" href="./static/styles/nav.css">
+    <!-- <link rel="stylesheet" href="./static/styles/borders.css"> -->
+    <link rel="stylesheet" href="./static/styles/components.css">
+    <link rel="stylesheet" href="./static/styles/style.css">
+    <link rel="stylesheet" href="./static/styles/mobile.css">
+    <link rel="stylesheet" href="./static/assets/icons/regular-icon-font-free/lineicons.css">
+    <title>Home</title>
+</head>
+<body>
+        <div class="primary-header" id="mobileTop">
+            <div class="logo">
+                <h1><span>Ororo</span>Master</h1>
+            </div>
+        </div>
+    <header class="header">
+        <div class="primary-header">
+            <div class="logo">
+                <h1><span>Ororo</span>Master</h1>
+            </div>
+            <div class="primary-header-row">
+                <div class="marquee-card">
+                    <span class="lni lni-telephone-1"></span>
+                    <a href="#">+254 7123 45678</a>
+                </div>
+                <div class="marquee-card">
+                    <span class="lni lni-envelope-1"></span>
+                    <a href="#">hello@ororomaster.co.ke</a>
+                </div>
+                <div class="marquee-card">
+                    <span class="lni lni-whatsapp"></span>
+                    <a href="#">Request a Free Site Visit</a>
+                </div>
+            </div>
+        </div>
+        <div class="secondary-header">
+            <nav class="nav" id="sideNav">
+                <a href="#" class="active">Home</a>
+                <a href="./templates/about.html">About Us</a>
+                <div class="dropdown">
+                    <a href="#" class="dropdown-link">Operations <span class="lni lni-chevron-down"></span></a>
+                    <div class="dropdown-menu">
+                        <!-- <a href="./templates/operations/design.html">Design</a> -->
+                        <a href="./build.html">General Building Works</a>
+                        <a href="./consultancy.html">Electrical Consultancy</a>
+                        <a href="./mechanical.html">Mechanical and Plumbing Works</a>
+                    </div>
+                </div>
+                <!-- <a href="./templates/services.html">Services</a> -->
+                <a href="./templates/projects-page.html">Projects</a>
+                <div class="dropdown">
+                    <a href="#" class="dropdown-link">News & Events <span class="lni lni-chevron-down"></span></a>
+                    <div class="dropdown-menu">
+                        <a href="./templates/news.html">Latest News</a>
+                        <a href="./templates/events.html">Upcoming Events</a>
+                    </div>
+                </div>
+                <a href="./templates/careers.html">Careers</a>
+                <a href="./templates/contact.html">Contact Us</a>
+            </nav>
+            <div class="footer-socials" id="navSocials">
+                <a href="#" class="lni lni-facebook"></a>
+                <a href="#" class="lni lni-instagram"></a>
+                <a href="#" class="lni lni-linkedin"></a>
+                <a href="#" class="lni lni-x"></a>
+                <a href="#" class="lni lni-youtube"></a>
+            </div>
+            <span id="openNav" class="lni lni-menu-hamburger-1 navOpen btn-primary" onclick="openNav()"></span>
+            <span id="closeNav" class="lni lni-xmark navClose btn-primary" onclick="closeNav()"></span>
+        </div>
+        <!-- <span class="lni lni-menu-hamburger-1 navOpen btn-primary" onclick="openNav()"></span> -->
+    </header>
+    <div class="slide-container">
+        <div class="slide">
+            <img src="/static/images/skyline3.jpg" alt="">
+            <div class="slide-overlay">
+                <h4 class="badge">Ororo Master Construction Ltd</h4>
+                <h1>Trusted Kenyan Design‑and‑Build Contractors for Residential, Commercial and Civil Works</h1>
+                <p>End‑to‑end project delivery — design inputs, project management and materials supply across Kenya.</p>
+                <div class="button-container">
+                    <button class="btn-primary">
+                        <span class="lni lni-whatsapp"></span>
+                        Request Free site visit
+                    </button>
+                    <button class="btn-secondary">
+                        Get a free quote
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <section class="about-section">
+        <div class="about-row">
+            <img src="/static/images/construction_image_10.jpeg" alt="">
+        </div>
+        <div class="about-row">
+            <h4 class="badge">About Ororo Master</h4>
+            <h1>Building the Future, One Project at a Time</h1>
+            <!-- <h2>Building the Future, One Project at a Time</h2> -->
+             <p>Ororo Master Company Limited provides design‑and‑build solutions, project management and materials supply for small to medium projects across Kenya.</p>
+             <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Aliquid nisi dignissimos eius officiis? Corporis dignissimos libero ratione id? Veritatis impedit iusto fugit maiores qui provident perspiciatis saepe! Commodi, quae veritatis!</p>
+             <a href="./templates/about.html" class="btn btn-primary">Learn More 
+                <svg xmlns="http://www.w3.org/2000/svg" 
+                    width="20" height="20" viewBox="0 0 24 24" 
+                    fill="none" stroke="currentColor" stroke-width="2" 
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="5" y1="12" x2="19" y2="12"></line>
+                    <polyline points="12 5 19 12 12 19"></polyline>
+                </svg>
+             </a>
+        </div>
+    </section>
+    <section class="services-section">
+        <div class="service-row">
+            <div class="service-card">
+                <h2>General Building Works</h2>
+                <p>Residential, commercial, industrial and institutional buildings; turnkey construction from foundations to finishes.</p>
+                <a class="link" href="#">Learn more <span class="lni lni-arrow-right"></span></a>
+            </div>
+            <div class="service-card">
+                <img src="/static/images/30183.jpg" alt="">
+                <!-- <img src="./static/images/construction_image_15.jpeg" alt=""> -->
+            </div>
+            <div class="service-card">
+                <h2>Electrical Consultancy</h2>
+                <p>Domestic and industrial electrical installations, generator installation and servicing, control panels, CCTV, electric fences and alarm systems.</p>
+                <a class="link" href="#">Learn more <span class="lni lni-arrow-right"></span></a>
+            </div>
+        </div>
+        <div class="service-row">
+            <div class="service-card">
+                <img src="/static/images/construction_image_7.jpeg" alt="">
+            </div>
+            <div class="service-card">
+                <h2>Mechanical and Plumbing</h2>
+                <p>Plumbing, drainage, sanitary fittings, water pumps, solar water heaters and bio‑digesters.</p>
+                <a class="link" href="#">Learn more <span class="lni lni-arrow-right"></span></a>
+            </div>
+            <div class="service-card">
+                <img src="/static/images/30223.jpg" alt="">
+            </div>
+        </div>
+    </section>
+    <div class="stats-section">
+        <div class="stat-box">
+            <h1>100+</h1>
+            <p>Projects Completed</p>
+        </div>
+        <div class="stat-box">
+            <h1>95%</h1>
+            <p>Satisfaction rate</p>
+        </div>
+        <div class="stat-box">
+            <h1>120+</h1>
+            <p>Satisfied clients</p>
+        </div>
+        <div class="stat-box">
+            <h1>10+</h1>
+            <p>Qualified Engineers</p>
+        </div>
+    </div>
+    <section class="team-section">
+        <h4 class="badge">Our Dedicated Team</h4>
+        <h1>Meet the Proffesionals Building Your Vision</h1>
+        <div class="team-container">
+            <div class="team-card">
+                <div class="team-social-links">
+                    <a href="#" class="lni lni-facebook"></a>
+                    <a href="#" class="lni lni-instagram"></a>
+                    <a href="#" class="lni lni-linkedin"></a>
+                    <a href="#" class="lni lni-x"></a>
+                </div>
+                <div class="card-image">
+                    <img src="./static/images/c64473c7fc3ee33526d9e455b67bfee8.jpg" alt="">
+                </div>
+                <div class="card-body">
+                    <h2>Steve Angano</h2>
+                    <p>Lead Engineer</p>
+                </div>
+            </div>
+            <div class="team-card">
+                <div class="team-social-links">
+                    <a href="#" class="lni lni-facebook"></a>
+                    <a href="#" class="lni lni-instagram"></a>
+                    <a href="#" class="lni lni-linkedin"></a>
+                    <a href="#" class="lni lni-x"></a>
+                </div>
+                <div class="card-image">
+                    <img src="./static/images/537e426af210afd24e8c68cd5dc57a82.jpg" alt="">
+                </div>
+                <div class="card-body">
+                    <h2>John Doe</h2>
+                    <p>Assistant Lead Engineer</p>
+                </div>
+            </div>
+            <div class="team-card">
+                <div class="team-social-links">
+                    <a href="#" class="lni lni-facebook"></a>
+                    <a href="#" class="lni lni-instagram"></a>
+                    <a href="#" class="lni lni-linkedin"></a>
+                    <a href="#" class="lni lni-x"></a>
+                </div>
+                <div class="card-image">
+                    <img src="./static/images/a33daf61bbe127f1604c119078ce466d.jpg" alt="">
+                </div>
+                <div class="card-body">
+                    <h2>Mary Anthony</h2>
+                    <p>Finance</p>
+                </div>
+            </div>
+            <div class="team-card" style="display: none;">
+                <div class="card-image">
+                    <img src="./static/images/e9fa1ad61c3a7783bbf6d73885e2edec.jpg" alt="">
+                </div>
+                <div class="card-body">
+                    <h2>Steve Angano</h2>
+                    <p>Lead Engineer</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="testimonial-section">
+        <div class="testimonial-container">
+            <div class="testimonial-row">
+                <h4 class="badge">Testimonials</h4>
+                <h1>What our customers <br> say about us.</h1>
+            </div>
+            <div class="testimonial-row">
+                <div class="testimonial-card">
+                    <div class="testimonial-header">
+                        <div class="profile">
+                            <img src="./static/images/construction_image_7.jpeg" alt="">
+                        </div>
+                        <div class="profile-body">
+                            <h3>Marvin Gaye</h3>
+                            <p class="role">House Owner</p>
+                        </div>
+                    </div>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsa eveniet dignissimos perspiciatis itaque, obcaecati similique soluta.</p>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-header">
+                        <div class="profile">
+                            <img src="./static/images/construction_image_2.jpg" alt="">
+                        </div>
+                        <div class="profile-body">
+                            <h3>Simon Kamau</h3>
+                            <p class="role">House Owner</p>
+                        </div>
+                    </div>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsa eveniet dignissimos perspiciatis itaque, obcaecati similique soluta.</p>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-header">
+                        <div class="profile">
+                            <img src="./static/images/construction_image_7.jpeg" alt="">
+                        </div>
+                        <div class="profile-body">
+                            <h3>Marvin Gaye</h3>
+                            <p class="role">House Owner</p>
+                        </div>
+                    </div>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsa eveniet dignissimos perspiciatis itaque, obcaecati similique soluta.</p>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-header">
+                        <div class="profile">
+                            <img src="./static/images/construction_image_2.jpg" alt="">
+                        </div>
+                        <div class="profile-body">
+                            <h3>Simon Kamau</h3>
+                            <p class="role">House Owner</p>
+                        </div>
+                    </div>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsa eveniet dignissimos perspiciatis itaque, obcaecati similique soluta.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="project-section">
+        <h4 class="badge">Recent Projects</h4>
+        <h1>We Stand Behind our Work</h1>
+        <div class="project-container">
+            <div class="project-card">
+                <img src="/static/images/mansion_2.jpeg" alt="">
+                <div class="project-overlay">
+                    <h3>4 bedroom maisonette</h3>
+                    <a class="link" href="#">View Full Case Study <span class="lni lni-arrow-right"></span></a>
+                </div>
+            </div>
+            <div class="project-card">
+                <img src="/static/images/30188.jpg" alt="">
+                <div class="project-overlay">
+                    <h3>A duplex apartment</h3>
+                    <a class="link" href="#">View Full Case Study <span class="lni lni-arrow-right"></span></a>
+                </div>
+            </div>
+        </div>
+        <a href="./templates/projects-page.html" class="btn btn-primary">View More <span class="lni lni-arrow-right"></span></a>
+    </section>
+    <div class="footer-section">
+        <section class="contact-section">
+            <div class="contact-container">
+                <div class="contact-row">
+                    <h4 class="badge">Contact Us Today</h4>
+                    <h1>For All Your Construction Needs!</h1>
+                    <p>Whether you have a project in mind and you’re looking for a reliable construction partner or you’re looking to take the next step in your career, we want to hear from you!</p>
+                </div>
+                <div class="contact-row">
+                    <button class="btn-primary">Contact Us <span class="lni lni-arrow-right"></span></button>
+                </div>
+            </div>
+        </section>
+        <footer class="footer">
+            <div class="footer-col">
+                <div class="logo"><h1><span>Ororo</span>Master</h1></div>
+                <p>Trusted Kenyan Design‑and‑Build Contractors for Residential, Commercial and Civil Works</p>
+            </div>
+            <div class="footer-col">
+                <h3>Quick Links</h3>
+                <a href="#">About Us</a>
+                <a href="#">Services</a>
+                <a href="#">Projects</a>
+                <a href="#">Terms</a>
+            </div>
+            <div class="footer-col">
+                <h3>Resources</h3>
+                <a href="#">News</a>
+                <a href="#">Careers</a>
+                <a href="#">Privacy Policy</a>
+            </div>
+            <div class="footer-col">
+                <h3>Contact Us</h3>
+                <p>Ororo Master Company Ltd <br> Thika Road, Off Thika Road Mall <br> Kasarani <br> P O Box 12345 - 00100 Nairobi, Kenya</p>
+                <p>Tel: +254 712345678 | <br>hello@ororomaster.com</p>
+            </div>
+        </footer>
+    </div>
+    <div class="rights">
+        <p>Copyright 2026 Ororo Master.</p>
+        <div class="footer-socials">
+            <a href="#" class="lni lni-facebook"></a>
+            <a href="#" class="lni lni-instagram"></a>
+            <a href="#" class="lni lni-linkedin"></a>
+            <a href="#" class="lni lni-x"></a>
+            <a href="#" class="lni lni-youtube"></a>
+        </div>
+    </div>
+    
+    <script src="./static/scripts/nav.js"></script>
+</body>
+</html>

@@ -1,0 +1,138 @@
+/* Button */
+button, a.btn {
+  width: fit-content;
+  border-radius: 2px;
+  padding: 12px 20px;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  text-wrap: nowrap;
+  transition: all .3s ease;
+  text-decoration: none;
+}
+a.btn {
+    font-size: var(--font-size-body);
+    line-height: 0% !important;
+}
+button span {
+    font-size: 20px !important;
+    margin: 0% !important;
+}
+.btn-primary, a.btn-primary {
+  background: var(--brand-accent);
+  color: #fff;
+  /* border-radius: 8px; */
+  padding: 12px 20px;
+  font-weight: 600;
+}
+.btn-primary:hover {
+    background: var(--brand-primary);
+  /* filter: brightness(0.96); */
+}
+.btn-secondary {
+  background: transparent;
+  color: var(--brand-primary);
+  border: 2px solid var(--brand-primary);
+  /* border-radius: 8px; */
+  padding: 10px 18px;
+}
+
+
+/* Input */
+input:focus, textarea:focus {
+  outline: none;
+  box-shadow: 0 0 0 4px rgba(44,110,75,0.12);
+  border-color: var(--brand-support);
+}
+/*  */
+.button-container {
+    margin-top: 1rem;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+/*  */
+
+/* Team Section */
+.team-section {
+    width: 100%;
+    padding: 4rem 2rem;
+    display: grid;
+    place-items: center;
+}
+.team-container {
+    width: 100%;
+    margin-top: 4rem;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1rem;
+}
+.team-card {
+    width: 100%;
+    display: grid;
+    position: relative;
+    /* gap: 1rem; */
+}
+/*  */
+.team-social-links {
+    position: absolute;
+    top: 0;
+    left: 0%;
+    display: flex;
+    flex-direction: column;
+    gap: .5rem;
+    background-color: var(--neutral-900);
+    padding: .5rem;
+    z-index: 2;
+}
+.team-social-links a {
+    text-decoration: none;
+    font-size: var(--font-size-h2);
+    color: var(--neutral-100);
+    transition: all .3s ease-in-out;
+}
+.team-social-links a:hover {
+    color: var(--brand-accent);
+}
+/*  */
+.card-image {
+    width: 100%;
+    height: 50vh;
+    overflow: hidden;
+}
+.card-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: top center;
+    transition: all .3s ease-in-out;
+}
+.team-card:hover img {
+    scale: 1.1;
+}
+.card-body {
+    padding: 1rem;
+    background-color: var(--brand-primary);
+}
+.team-card:nth-child(2) .card-body {
+    background-color: var(--brand-accent);
+}
+.card-body h2 {
+    color: var(--neutral-100);
+    margin-bottom: 0;
+}
+.card-body p {
+    color: var(--neutral-100);
+}
+/*  */
+
+@media (max-width: 576px) {
+    .btn-secondary {
+    color: var(--neutral-100);
+    border: 2px solid var(--neutral-100);
+    }
+}

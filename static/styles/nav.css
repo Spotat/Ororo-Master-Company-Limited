@@ -1,0 +1,306 @@
+.header,
+#mobileTop {
+    width: 100%;
+    display: grid;
+    position: sticky;
+    top: 0;
+    z-index: 99;
+    background-color: white;
+}
+#mobileTop {
+    display: none;
+    position: fixed;
+}
+.primary-header {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+    justify-content: space-between;
+    padding: 2rem;
+}
+.primary-header-row {
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+}
+span.navOpen, span.navClose {
+    color: white !important;
+    padding: 12px !important;
+    display: none;
+}
+
+.marquee-card {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+.marquee-card span {
+    font-size: var(--font-size-h2);
+    color: var(--neutral-900);
+    /* background-color: #fff !important; */
+}
+.marquee-card a {
+    text-wrap: nowrap;
+    font-size: var(--font-size-body);
+    font-family: var(--body-font);
+    font-weight: 500;
+    color: var(--neutral-900);
+    text-decoration: none;
+    transition: all .3s ease-in-out;
+}
+.marquee-card a:hover {
+    color: var(--brand-accent);
+}
+
+.logo h1 {
+    font-size: 14px;
+    text-wrap: nowrap;
+    text-transform: capitalize;
+    color: var(--brand-primary) !important;
+    font-weight: 500;
+    text-transform: uppercase;
+    margin: 0% !important;
+}
+.logo span {
+    padding: 5px;
+    color: white;
+    border-radius: 10px;
+    background-color: var(--brand-support);
+}
+
+/* Nav styles */
+.secondary-header {
+    width: 100%;
+    padding: 0 2rem;
+    background-color: var(--brand-primary);
+    display: none;
+    align-items: center;
+    justify-content: space-between;
+}
+.footer-socials#navSocials a {
+    color: var(--neutral-100);
+    padding: 1rem 0;
+}
+.footer-socials#navSocials a:hover {
+    color: var(--brand-accent);
+}
+nav {
+    /* width: 100%; */
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+}
+nav a {
+    color: var(--neutral-100);
+    font-size: var(--font-size-h4);
+    font-family: var(--body-font);
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-weight: 500;
+    transition: all 0.3s ease-in-out;
+}
+nav > a {
+    padding: 1rem 0;
+    text-wrap: nowrap;
+}
+nav a > span {
+    margin: 0% !important;
+    font-size: 12px;
+    transition: all 0.3s ease-in-out;
+}
+nav a.active,
+nav a:hover,
+.dropdown-link.active {
+    color: var(--brand-accent) !important;
+}
+nav a:hover > span {
+    transform: rotate(180deg);
+}
+/* SECONDARY STYLE  */
+.secondary-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.secondary-header 
+a.dropdown-link {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: var(--font-size-h4);
+    font-family: var(--body-font);
+    text-decoration: none;
+    color: var(--neutral-100);
+    font-weight: 500;
+}
+.dropdown {
+  position: relative;
+    overflow: hidden;
+}
+.dropdown a {
+  padding: 1rem 0;
+}
+
+.dropdown-menu {
+    width: 250px;
+  /* display: none; */
+  position: absolute;
+  top: 150%;
+  left: 0;
+  background-color: var(--neutral-100);
+  /* background-color: var(--brand-primary); */
+  padding: 1rem;
+  border-radius: 0px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+  z-index: -999;
+  transition: all 0.3s ease-in-out;
+  opacity: 0;
+}
+.dropdown-menu a {
+  display: block;
+  padding: 0.5rem 1rem;
+  color: var(--neutral-900);
+  text-decoration: none;
+  font-size: var(--font-size-h4);
+  font-family: var(--body-font);
+  font-weight: 500;
+}
+.dropdown-menu a:hover {
+  color: var(--brand-accent);
+  background-color: var(--neutral-100);
+}
+.dropdown:hover {
+    overflow: visible;
+}
+.dropdown:hover .dropdown-menu {
+  display: block;
+  z-index: 999;
+  top: 100%;
+  opacity: 1;
+}
+/*  */
+
+/* Footer Section */
+footer {
+    width: 100%;
+    background: var(--image-overlay);
+    backdrop-filter: brightness(.05);
+    /* background-color: var(--brand-support); */
+    /* background-color: var(--neutral-900); */
+    padding: 4rem 2rem;
+    display: flex;
+    align-items: flex-start;
+    gap: 2rem;
+    justify-content: space-between;
+}
+footer .logo {
+    margin-bottom: 2rem;
+}
+.footer-col {
+    flex: 1;
+    display: grid;
+}
+.footer-col h3 {
+    color: var(--neutral-100);
+    /* text-decoration: underline; */
+}
+.footer-col a {
+    text-decoration: none;
+    color: var(--neutral-100);
+    margin-bottom: 1rem;
+    font-size: var(--font-size-h4);
+    font-family: var(--body-font);
+}
+.footer-col p {
+    margin-bottom: 1rem;
+    color: var(--neutral-100);
+}
+
+.rights {
+    width: 100%;
+    padding: 12px 2rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.rights p {
+    color: #888;
+    /* color: var(--brand-support); */
+}
+.footer-socials {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+.footer-section a {
+    text-decoration: none;
+    color: var(--neutral-100);
+    font-size: var(--font-size-body);
+    transition: all .3s ease;
+}
+.footer-section a:hover {
+    color: var(--brand-accent) !important;
+        text-decoration: none;
+}
+
+@media (max-width: 576px) {
+    .header {
+        position: static;
+        position: relative;
+    }
+    #mobileTop {
+        /* display: flex; */
+    }
+    .primary-header {
+        justify-content: center;
+        padding: 1rem;
+    }
+    .secondary-header {
+        padding: .5rem 1rem;
+        display: flex !important;
+    }
+    .primary-header-row {
+        display:    none;
+    }
+    span.navOpen {
+        display: block;
+    }
+    nav {   
+        height: fit-content !important;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        background-color: var(--brand-primary);
+        display: flex;
+        align-items: flex-start;
+        flex-direction: column;
+        padding: 1em;
+        gap: 1rem;
+        transform: translateY(-200%);
+        z-index: 99;
+        transition: all .3s ease;
+        opacity: 0;
+        /* display: none; */
+    }
+    footer {
+        flex-wrap: wrap;
+        padding: 4rem 1rem;
+    }
+    .footer-col {
+        flex: 35%;
+    }
+    .footer-col > a {
+        color: white !important;
+    }
+    .footer-col a:hover {
+        color: var(--brand-accent) !important;
+            text-decoration: none;
+    }
+    .rights {
+        flex-direction: column;
+        gap: 1rem;
+    }
+}

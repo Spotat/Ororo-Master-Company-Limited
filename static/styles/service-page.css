@@ -1,0 +1,43 @@
+* {
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+    line-height: 1.5;
+}
+
+/* Service Section */
+.service-section {
+    padding: 4rem;
+    display: grid;
+    place-items: center;
+    /* gap: 4rem; */
+}
+.service-section > p {
+    text-align: center;
+}
+.service-container {
+    width:78%;
+    /* padding: 4rem; */
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 4rem;
+    margin-bottom: 4rem;
+    margin-top: 4rem;
+}
+ul {
+    list-style-position: inside;
+}
+li {
+    font-size: var(--font-size-body);
+    font-family: var(--body-font);
+    font-weight: 500;
+    color: var(--neutral-900);
+}
+
+/* Project Section */
+.project-section#serviceSim {
+    width: 100%;
+    padding: 0 4rem 2rem;
+    display: grid;
+    place-items: center;
+}
