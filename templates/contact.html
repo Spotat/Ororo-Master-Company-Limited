@@ -51,8 +51,8 @@
                 <div class="dropdown">
                     <a href="#" class="dropdown-link">News & Events <span class="lni lni-chevron-down"></span></a>
                     <div class="dropdown-menu">
-                        <a href="./templates/news.html">Latest News</a>
-                        <a href="./templates/events.html">Upcoming Events</a>
+                        <a href="./news.html">Latest News</a>
+                        <a href="./events.html">Upcoming Events</a>
                     </div>
                 </div>
                 <a href="./careers.html">Careers</a>
@@ -65,7 +65,8 @@
                 <a href="#" class="lni lni-x"></a>
                 <a href="#" class="lni lni-youtube"></a>
             </div>
-            <span class="lni lni-menu-hamburger-1 navOpen btn-primary"></span>
+            <span id="openNav" class="lni lni-menu-hamburger-1 navOpen btn-primary" onclick="openNav()"></span>
+            <span id="closeNav" class="lni lni-xmark navClose btn-primary" onclick="closeNav()"></span>
         </div>
     </header>
     <section class="contact-section">
@@ -155,5 +156,6 @@
             <a href="#" class="lni lni-youtube"></a>
         </div>
     </div>
+    <script src="../static/scripts/nav.js"></script>
 </body>
 </html>

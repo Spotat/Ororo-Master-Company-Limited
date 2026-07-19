@@ -130,6 +130,19 @@ input:focus, textarea:focus {
 }
 /*  */
 
+/* Scroll Animations */
+.fade-in-up {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: all 0.8s ease-out;
+}
+
+.fade-in-up.active {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+
 @media (max-width: 576px) {
     .btn-secondary {
     color: var(--neutral-100);

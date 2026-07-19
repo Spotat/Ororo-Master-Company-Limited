@@ -43,7 +43,7 @@
                     <div class="dropdown-menu">
                         <!-- <a href="./templates/operations/design.html">Design</a> -->
                         <a href="./build.html">General Building Works</a>
-                        <a class="active" href="./consultancy.html">Electrical Consultancy</a>
+                        <a href="./consultancy.html" class="active">Electrical Consultancy</a>
                         <a href="./mechanical.html">Mechanical and Plumbing Works</a>
                     </div>
                 </div>
@@ -66,7 +66,8 @@
                 <a href="#" class="lni lni-x"></a>
                 <a href="#" class="lni lni-youtube"></a>
             </div>
-            <span class="lni lni-menu-hamburger-1 navOpen btn-primary"></span>
+            <span id="openNav" class="lni lni-menu-hamburger-1 navOpen btn-primary" onclick="openNav()"></span>
+            <span id="closeNav" class="lni lni-xmark navClose btn-primary" onclick="closeNav()"></span>
         </div>
     </header>
     <section class="service-section">
@@ -80,7 +81,7 @@
         </div>
         <button class="btn-primary">Book Electrical Assessment</button>
     </section>
-    <section class="project-section" id="serviceSim">
+    <section class="project-section" id="serviceSim" style="display: none;">
         <h4 class="badge">Similar Projects</h4>
         <h1>Projects For Inspiration</h1>
         <div class="project-container">
@@ -156,5 +157,6 @@
             <a href="#" class="lni lni-youtube"></a>
         </div>
     </div>
+    <script src="../static/scripts/nav.js"></script>
 </body>
 </html>

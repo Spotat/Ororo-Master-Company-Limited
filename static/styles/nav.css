@@ -81,6 +81,7 @@ span.navOpen, span.navClose {
 .footer-socials#navSocials a {
     color: var(--neutral-100);
     padding: 1rem 0;
+    text-decoration: none;
 }
 .footer-socials#navSocials a:hover {
     color: var(--brand-accent);
@@ -255,15 +256,23 @@ footer .logo {
         /* display: flex; */
     }
     .primary-header {
-        justify-content: center;
+        /* justify-content: center; */
         padding: 1rem;
     }
     .secondary-header {
         padding: .5rem 1rem;
         display: flex !important;
+        background-color: #fff;
+    }
+    .footer-socials#navSocials a {
+        color: var(--neutral-900);
+        padding: 1rem 0;
     }
     .primary-header-row {
-        display:    none;
+        /* display:    none; */
+    }
+    .primary-header-row .marquee-card:not(:nth-child(3)) {
+        display: none;
     }
     span.navOpen {
         display: block;
@@ -284,6 +293,9 @@ footer .logo {
         transition: all .3s ease;
         opacity: 0;
         /* display: none; */
+    }
+    .footer-section > .contact-section {
+        padding: 0%;
     }
     footer {
         flex-wrap: wrap;

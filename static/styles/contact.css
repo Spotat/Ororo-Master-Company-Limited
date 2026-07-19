@@ -53,3 +53,15 @@ input {
 form button {
     margin-top: 4rem;
 }
+
+@media (max-width: 578px) {
+    .contact-section > h1 {
+        display: none;
+    }
+    .contacts-container {
+        margin-top: 0;
+    }
+    .contacts-row h3 {
+        width: 100%;
+    }
+}

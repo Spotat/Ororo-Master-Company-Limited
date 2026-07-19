@@ -1,6 +1,6 @@
 @media (max-width: 576px) {
     .slide-container {
-        height: 20rem;
+        height: 25rem;
     }
     .slide-overlay {
         padding: 4rem 1rem;
@@ -91,7 +91,7 @@
         grid-template-columns: 1fr;
     }
 
-    /* Conact Page */
+    /* Contact Page */
 
     .contact-section {
         padding: 2rem 1rem;
@@ -120,7 +120,7 @@
     }
     .service-container  {
         width: 100%;
-        padding: ;
+        /* padding: ; */
         grid-template-columns: 1fr;
     }
     .service-container > .service-row {
