@@ -15,12 +15,15 @@
     width: 100%;
     display: grid;
 }
+.proj-slide-row:nth-child(2) {
+    padding-right: 2rem;
+}
 .proj-slide-row > a {
     margin-top: 4rem;
 }
 .proj-slide-row img {
     width: 100%;
-    height: 30rem;
+    height: 35rem;
     object-fit: cover;
     object-position: center;
 }
@@ -106,4 +109,7 @@
     .project-card {
         height: 21rem;
     }
+    /* .proj-slide-row:nth-child(2) {
+        padding-right: 0;
+    } */
 }

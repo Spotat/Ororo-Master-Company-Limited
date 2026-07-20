@@ -92,6 +92,7 @@
     justify-content: center;
     background-color: var(--brand-primary);
     overflow: hidden;
+    position: relative;
 }
 .service-row:nth-child(1) .service-card:nth-child(2) {
     padding: 0%;
@@ -129,6 +130,31 @@
     gap: 1rem;
     text-wrap: nowrap;
     text-decoration: none;
+    transition: all .3s ease-in-out;
+}
+.service-card .link span {
+    font-size: var(--font-size-h2);
+    transition: all .3s ease-in-out;
+}
+.service-row:nth-child(2) > .service-card:nth-child(2) 
+a.link:hover { 
+    color: var(--brand-primary);
+}
+/* Number Element */
+.number_element {
+    position: absolute;
+    bottom: 1rem;
+    right: 1rem;
+    /* font-size: var(--font-size-h1);
+    font-weight: 700;
+    color: var(--brand-accent); */
+}
+.number_element span {
+    font-size: calc(var(--font-size-h1)*1.5);
+    font-weight: 600;
+    color: #e6e9ecb2;
+    /* color: var(--neutral-200); */
+    font-family: var(--heading-font);
 }
 
 /* Team Section */

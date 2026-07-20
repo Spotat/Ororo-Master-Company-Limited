@@ -77,6 +77,42 @@ p {
     font-weight: 300;
     font-family: "Futura-Medium";
 }
+a.link:hover { 
+    color: var(--brand-accent);
+}
+a.link:hover span {
+    /* animation: moveReverse 0.8s ease-in-out infinite; */
+    animation: moveRight 0.6s ease-in-out;
+    /* transform: translateX(5px); */
+}
+
+/* Forward and backwards moving span animation on link hover */
+@keyframes moveRight {
+    0% { 
+        transform: translateX(0); 
+        opacity: 1;
+    }
+    35% { 
+        transform: translateX(20px); 
+        opacity: .8;
+    }
+    65% {
+        transform: translateX(-250%); 
+        opacity: 0;
+    }
+    100% {
+        transform: translateX(0); 
+        opacity: 1;
+    }
+}
+@keyframes moveReverse {
+    0% { transform: translateX(0); }
+    35% { transform: translateX(15px); }
+    65% { transform: translateX(0); }
+    100% { transform: translateX(15px); }
+}
+
+
 .badge {
     font-weight: 500 !important;
     width: fit-content;
