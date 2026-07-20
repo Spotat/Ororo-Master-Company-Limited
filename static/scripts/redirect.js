@@ -6,7 +6,7 @@ function redirectToPage(url) {
 document.querySelectorAll(".redirectBtn").forEach((button) => {
   button.addEventListener("click", function() {
     // You can set different targets using data attributes
-    const targetUrl = this.getAttribute("data-url") || "/portfolio.html";
+    const targetUrl = this.getAttribute("data-url") || "./templates/contact.html";
     redirectToPage(targetUrl);
   });
 });
