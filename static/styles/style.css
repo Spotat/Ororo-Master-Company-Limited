@@ -314,6 +314,14 @@ a.link:hover {
     height: 60px;
     border-radius: 50%;
     overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--brand-primary);
+}
+.profile > span {
+    font-size: var(--font-size-h2);
+    color: var(--neutral-100);
 }
 .profile img {
     width: 100%;
